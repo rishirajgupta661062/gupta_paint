@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gupta Painting Contractors</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="rainbow"></div>
+
+<header>
+  <div class="nav">
+    <div class="logo">
+      <h1>Gupta Painting Contractors</h1>
+      <p>Munna Kumar Gupta | Delhi Shakurpur</p>
+    </div>
+    <a href="#register">Book Free Inspection</a>
+  </div>
+</header>
+
+<section class="hero">
+  <small>✨ PROFESSIONAL PAINTING SERVICES</small>
+  <h2>Give Your Home a <span>Beautiful New Look</span></h2>
+  <p>
+    Living abroad? Get your Indian home painted without
+    travelling back. We coordinate with your local caretaker.
+  </p>
+  <a href="#register">Register Your House</a>
+</section>
+
+<section class="container">
+  <div class="section-title">
+    <h2>Our Painting Services</h2>
+    <p>Select a service to fill your inquiry form.</p>
+  </div>
+
+  <div class="services">
+
+    <div class="service" onclick="choose('Interior Rooms Painting')">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Interior Painting">
+      <h3>Interior Painting ↗</h3>
+    </div>
+
+    <div class="service" onclick="choose('Exterior / Outside Wall Painting')">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="Exterior Painting">
+      <h3>Exterior Painting ↗</h3>
+    </div>
+
+    <div class="service" onclick="choose('Dampness / Waterproofing + Repainting')">
+      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Waterproofing">
+      <h3>Waterproofing ↗</h3>
+    </div>
+
+    <div class="service" onclick="choose('Wood Polish & Furniture Solutions')">
+      <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80" alt="Wood Polish">
+      <h3>Wood Polish ↗</h3>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="register">
+
+  <div class="section-title">
+    <h2>NRI House Registration</h2>
+    <p>Fill in your details for a free inspection inquiry.</p>
+  </div>
+
+  <div class="form-card">
+
+    <form id="nriForm">
+
+      <h3>1. Homeowner Details</h3>
+
+      <div class="row">
+        <div class="group">
+          <label>Full Name *</label>
+          <input id="ownerName" required placeholder="Your full name">
+        </div>
+
+        <div class="group">
+          <label>Current Country *</label>
+          <input id="country" required placeholder="USA, UAE, Canada">
+        </div>
+
+        <div class="group">
+          <label>WhatsApp Number *</label>
+          <input id="ownerWhatsapp" type="tel" required placeholder="+1 416 555 0198">
+        </div>
+
+        <div class="group">
+          <label>Best Time to Call</label>
+          <input id="callTime" placeholder="Evening 7 PM">
+        </div>
+      </div>
+
+      <h3>2. Property Details in India</h3>
+
+      <div class="row">
+        <div class="group">
+          <label>House / Flat Number *</label>
+          <input id="houseNumber" required placeholder="House No. 42">
+        </div>
+
+        <div class="group">
+          <label>City & State *</label>
+          <input id="cityState" required placeholder="Delhi, India">
+        </div>
+      </div>
+
+      <div class="group">
+        <label>Full Address *</label>
+        <textarea id="fullAddress" rows="3" required placeholder="Complete house address"></textarea>
+      </div>
+
+      <div class="row">
+        <div class="group">
+          <label>Service Required *</label>
+          <select id="workType" required>
+            <option value="Full House (Interior + Exterior)">Full House</option>
+            <option value="Interior Rooms Painting">Interior Painting</option>
+            <option value="Exterior / Outside Wall Painting">Exterior Painting</option>
+            <option value="Dampness / Waterproofing + Repainting">Waterproofing</option>
+            <option value="Wood Polish & Furniture Solutions">Wood Polish</option>
+          </select>
+        </div>
+
+        <div class="group">
+          <label>House Size</label>
+          <input id="houseSize" placeholder="3 BHK / 1500 sq ft">
+        </div>
+      </div>
+
+      <h3>3. Local Caretaker Details</h3>
+
+      <div class="row">
+        <div class="group">
+          <label>Caretaker Name *</label>
+          <input id="caretakerName" required placeholder="Caretaker name">
+        </div>
+
+        <div class="group">
+          <label>Caretaker Mobile *</label>
+          <input id="caretakerPhone" type="tel" required placeholder="+91 9876543210">
+        </div>
+      </div>
+
+      <h3>4. Upload House Photos</h3>
+
+      <div class="group">
+        <label class="upload" for="housePhotos">
+          📷 Click Here to Select House Photos
+        </label>
+        <input id="housePhotos" type="file" accept="image/*" multiple hidden>
+        <p id="fileCount"></p>
+      </div>
+
+      <button class="submit" type="submit">
+        Submit Inquiry & Connect on WhatsApp
+      </button>
+
+    </form>
+
+    <div id="summary">
+      <h3>✅ Inquiry Generated Successfully!</h3>
+      <p>Check your details and send them to the contractor.</p>
+      <pre id="summaryOutput"></pre>
+
+      <a id="waLink" class="whatsapp" target="_blank" rel="noopener">
+        📲 Send Details on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <h2>Gupta Painting Contractors</h2>
+  <p>Proprietor: Munna Kumar Gupta</p>
+  <p>Delhi Shakurpur, Near Bus Stop</p>
+  <p>WhatsApp: +91 91499 43438</p>
+  <p style="margin-top:15px;font-size:12px">
+    © 2026 Gupta Painting Contractors. All Rights Reserved.
+  </p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
